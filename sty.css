@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+#logo img {
+    height: 50px;
+    width: auto;
+}
+#heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: white;
+    position: sticky;
+    top: 0;
+}
+#links a,
+#register a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+}
+
+#register a:last-child {
+    background: black;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+#titles {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#search{
+    margin-top: 20px;
+}
+
+#search input {
+    padding: 10px;
+    width: 250px;
+    margin: 5px;
+}
+
+#search button {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#company-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px 40px;
+}
+
+#company-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+#company-card img {
+    width: 100px;
+    margin-top: 10px;
+}
+#section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin: 40px 0;
+}
+
+#card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 25px;
+  border-radius: 15px;
+  background-color: #f5f5f5;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  cursor: pointer;
+}
+
+#card:hover {
+  transform: translateY(-4px);
+  background-color: #ececec;
+}
+
+#icon {
+  background-color: #e8e8e8;
+  padding: 10px;
+  border-radius: 50%;
+  font-size: 18px;
+}
+#location-section {
+  margin: 20px 0;
+  text-align: center;
+}
+
+#locations {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 15px;
+}
+
+#locations a {
+  text-decoration: none;
+  color: #4f46e5;
+  font-weight: 500;
+  padding: 8px 16px;
+  border: 1px solid #4f46e5;
+
+  display: inline-block;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+}
+#jobContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+.job-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
