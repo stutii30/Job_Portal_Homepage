@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Expense.css">
+</head>
+<body>
+    <div id="heading">
+    <h2>Expense Tracker</h2>
+    <h3>Track your expenses, spend money wisely</h3>
+    </div>
+    <div id="info">
+        <input type="text" id="name" placeholder="Expense Name" required>
+        <input type="number" id="amt" placeholder="Amount" required>
+        <input list="categories" id="category" placeholder="Select category">
+        <datalist id="categories">
+            <option value="Food">
+            <option value="Travel">
+            <option value="Shopping">
+        </datalist>
+    </div>
+    <br><br>
+    <div id="buttons">
+    <button id="b1" onclick="addexpense()">Add Expense</button>
+    <button id="b2" onclick="updateExpense()">Update Expense</button>
+    </div>
+    <table id="tables">
+       <thead>
+<tr>
+<th>Expense Name</th>
+<th>Amount</th>
+<th>Category</th>
+<th>Actions</th>
+</tr>
+</thead>
+        <tbody id="etable"></tbody>
+    </table>
+    <h3>Total Expense: ₹<span id="total">0</span></h3>
+    <script src="Expense.js"></script>
+</body>
+</html>
